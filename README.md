@@ -1,51 +1,47 @@
 # privacy
-privacy
+POLÍTICA DE PRIVACIDADE – ECOSSISTEMA CONNECTPAY ($PAGO)
+Última atualização: 26 de janeiro de 2026
 
-PRIVACY POLICY – PAY&GO
-Entity in Charge: TyroneTelecom (Tax ID/CNPJ: 11.206.600/0001-90)
+A ConnectPay valoriza a sua privacidade. Esta política descreve como tratamos as informações no nosso aplicativo e nas interações com o token $PAGO.
 
-Last Updated: January 21, 2026
+1. COLETA MÍNIMA DE DADOS
+Diferente de sistemas financeiros tradicionais, o ecossistema ConnectPay foi projetado para operar com o mínimo de dados pessoais:
 
-1. Data Collection: We collect basic registration information (name and email) and public wallet addresses from Bitcoin and EVM networks to process rewards through the ConnectPay infrastructure.
+Dados da Blockchain: Coletamos e processamos o endereço da sua carteira pública (Public Wallet Address) para viabilizar transações, staking e pagamentos.
 
-2. Use of Information: The data is used exclusively for the operation of the cashback system, account security, and transaction verification.
+Dados de Uso: Podemos coletar dados técnicos anônimos (tipo de dispositivo, sistema operacional) para otimizar o desempenho do aplicativo.
 
-3. Custody and Security: Pay&Go is a non-custodial/native wallet application. We do not store your private keys or seed phrases on our servers. The user has full control and exclusive responsibility over their digital assets.
+2. NATUREZA PÚBLICA DA BLOCKCHAIN
+O usuário reconhece que a rede Polygon é uma blockchain pública. Todas as transações realizadas com o token $PAGO, incluindo valores, datas e endereços de origem/destino, são permanentes e visíveis para qualquer pessoa através de exploradores de blocos (como o PolygonScan). A ConnectPay não pode apagar ou modificar dados registrados na blockchain.
 
-4. Data Rights (GDPR/LGPD): We respect global data protection laws. You may request the deletion of your account and personal data at any time via our support channels.
+3. USO DAS INFORMAÇÕES
+As informações coletadas são utilizadas exclusivamente para:
 
-5. Contact: For privacy-related inquiries, contact us at: [SEU-EMAIL-AQUI]
+Processar transações e operações de Staking.
 
-TERMS OF SERVICE – PAY&GO
-1. Services: Pay&Go provides a technical interface for digital asset management and the receipt of cashback benefits.
+Garantir a segurança e integridade do ecossistema.
 
-2. Market Risk: The user acknowledges that the value of Bitcoin and other digital assets is highly volatile. TyroneTelecom is not responsible for market fluctuations or financial losses.
+Cumprir obrigações legais e regulatórias (como normas de Prevenção à Lavagem de Dinheiro - AML), quando necessário.
 
-3. Responsibility for Credentials: The user is solely responsible for safeguarding their recovery phrase (Seed Phrase). The loss of this phrase results in the irreversible loss of all funds associated with the wallet. Pay&Go cannot recover keys for the user.
+4. COOKIES E RASTREAMENTO
+Nosso site e interfaces podem utilizar cookies técnicos para manter a conexão da sua carteira (WalletConnect) ativa durante a sessão. Não utilizamos cookies para rastreamento publicitário de terceiros ou venda de perfis comportamentais.
 
-4. Limitation of Liability: The ConnectPay platform acts as a technological integrator. Network issues, such as Bitcoin blockchain congestion or third-party node failures, are external to our control.
+5. COMPARTILHAMENTO DE DADOS
+A ConnectPay não vende, aluga ou comercializa seus dados com terceiros. Dados podem ser compartilhados apenas:
 
-5. Eligibility: By using this app, you represent that you are of legal age in your jurisdiction to engage in financial transactions involving digital assets.
+Com provedores de infraestrutura técnica (ex: nós da rede Polygon).
 
+Se exigido por ordens judiciais de autoridades competentes em conformidade com leis globais.
 
+6. SEGURANÇA
+Implementamos medidas de segurança de nível institucional para proteger a interface do aplicativo. No entanto, o usuário é o único responsável pela segurança de suas Chaves Privadas e Seed Phrases. Recomendamos o uso de autenticação biométrica disponível no App.
 
+7. DIREITOS DO USUÁRIO
+Como um protocolo descentralizado, você tem o direito de:
 
-POLÍTICA DE PRIVACIDADE – PAY&GO
-Entidade Responsável: TyroneTelecom (CNPJ: 11.206.600/0001-90) Data da última atualização: 21 de Janeiro de 2026.
+Cessar o uso do aplicativo a qualquer momento.
 
-Coleta de Dados: Coletamos informações básicas de cadastro (nome e e-mail) e endereços de carteiras públicas das redes Bitcoin e EVM para processamento de recompensas via infraestrutura ConnectPay.
+Transferir seus ativos para qualquer outra carteira compatível com ERC-20 (liberdade de custódia).
 
-Uso de Informações: Os dados são utilizados exclusivamente para o funcionamento do sistema de cashback e segurança da conta.
-
-Custódia: O Pay&Go é um aplicativo de carteira nativa. Não armazenamos suas chaves privadas em nossos servidores. O usuário possui controle total e responsabilidade exclusiva sobre seus ativos.
-
-LGPD: Respeitamos a Lei Geral de Proteção de Dados. Você pode solicitar a exclusão de seus dados a qualquer momento via suporte.
-
-TERMOS DE USO – PAY&GO
-Serviços: O Pay&Go fornece uma interface para gestão de criptoativos e recebimento de benefícios.
-
-Risco de Mercado: O usuário aceita que o valor do Bitcoin e outros ativos é volátil. A TyroneTelecom não se responsabiliza por variações de mercado.
-
-Segurança: O usuário é o único responsável pela guarda de sua frase de recuperação (Seed Phrase). A perda desta frase implica na perda irreversível dos fundos.
-
-Limitação de Responsabilidade: A plataforma ConnectPay atua como integradora tecnológica. Problemas de rede (como congestionamento da rede Bitcoin) são de natureza externa.
+8. ALTERAÇÕES NA POLÍTICA
+Reservamo-nos o direito de atualizar esta política para refletir mudanças regulatórias no mercado global de criptoativos. Notificaremos os usuários através de avisos no aplicativo sobre mudanças significativas.
