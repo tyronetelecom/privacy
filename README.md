@@ -1,47 +1,49 @@
-# privacy
-POLÍTICA DE PRIVACIDADE – ECOSSISTEMA CONNECTPAY ($PAGO)
-Última atualização: 26 de janeiro de 2026
+PRIVACY POLICY – CONNECTPAY ECOSYSTEM ($PAGO)
+Last Updated: January 26, 2026
 
-A ConnectPay valoriza a sua privacidade. Esta política descreve como tratamos as informações no nosso aplicativo e nas interações com o token $PAGO.
+ConnectPay values your privacy. This policy describes how we handle information within our application and through interactions with the $PAGO token.
 
-1. COLETA MÍNIMA DE DADOS
-Diferente de sistemas financeiros tradicionais, o ecossistema ConnectPay foi projetado para operar com o mínimo de dados pessoais:
+1. MINIMAL DATA COLLECTION
+Unlike traditional financial systems, the ConnectPay ecosystem is designed to operate with minimal personal data:
 
-Dados da Blockchain: Coletamos e processamos o endereço da sua carteira pública (Public Wallet Address) para viabilizar transações, staking e pagamentos.
+Blockchain Data: We collect and process your public wallet address to enable transactions, staking, and payments.
 
-Dados de Uso: Podemos coletar dados técnicos anônimos (tipo de dispositivo, sistema operacional) para otimizar o desempenho do aplicativo.
+Usage Data: We may collect anonymous technical data (e.g., device type, operating system) to optimize application performance.
 
-2. NATUREZA PÚBLICA DA BLOCKCHAIN
-O usuário reconhece que a rede Polygon é uma blockchain pública. Todas as transações realizadas com o token $PAGO, incluindo valores, datas e endereços de origem/destino, são permanentes e visíveis para qualquer pessoa através de exploradores de blocos (como o PolygonScan). A ConnectPay não pode apagar ou modificar dados registrados na blockchain.
+2. PUBLIC NATURE OF THE BLOCKCHAIN
+The user acknowledges that the Polygon network is a public blockchain. All transactions conducted with the $PAGO token—including amounts, dates, and originating/destination addresses—are permanent and visible to anyone via block explorers (such as PolygonScan). ConnectPay cannot delete or modify data recorded on the blockchain.
 
-3. USO DAS INFORMAÇÕES
-As informações coletadas são utilizadas exclusivamente para:
+3. USE OF INFORMATION
+The information collected is used exclusively to:
 
-Processar transações e operações de Staking.
+Process transactions and Staking operations.
 
-Garantir a segurança e integridade do ecossistema.
+Ensure the security and integrity of the ecosystem.
 
-Cumprir obrigações legais e regulatórias (como normas de Prevenção à Lavagem de Dinheiro - AML), quando necessário.
+Comply with legal and regulatory obligations (such as Anti-Money Laundering - AML standards), when necessary.
 
-4. COOKIES E RASTREAMENTO
-Nosso site e interfaces podem utilizar cookies técnicos para manter a conexão da sua carteira (WalletConnect) ativa durante a sessão. Não utilizamos cookies para rastreamento publicitário de terceiros ou venda de perfis comportamentais.
+4. COOKIES AND TRACKING
+Our website and interfaces may use technical cookies to keep your wallet connection (WalletConnect) active during your session. We do not use cookies for third-party advertising tracking or the sale of behavioral profiles.
 
-5. COMPARTILHAMENTO DE DADOS
-A ConnectPay não vende, aluga ou comercializa seus dados com terceiros. Dados podem ser compartilhados apenas:
+5. DATA SHARING
+ConnectPay does not sell, rent, or trade your data with third parties. Data may only be shared:
 
-Com provedores de infraestrutura técnica (ex: nós da rede Polygon).
+With technical infrastructure providers (e.g., Polygon network nodes).
 
-Se exigido por ordens judiciais de autoridades competentes em conformidade com leis globais.
+If required by court orders from competent authorities in compliance with global laws.
 
-6. SEGURANÇA
-Implementamos medidas de segurança de nível institucional para proteger a interface do aplicativo. No entanto, o usuário é o único responsável pela segurança de suas Chaves Privadas e Seed Phrases. Recomendamos o uso de autenticação biométrica disponível no App.
+6. SECURITY
+We implement institutional-grade security measures to protect the application interface. However, the user is solely responsible for the security of their Private Keys and Seed Phrases. We strongly recommend the use of biometric authentication available within the App.
 
-7. DIREITOS DO USUÁRIO
-Como um protocolo descentralizado, você tem o direito de:
+7. USER RIGHTS
+As a decentralized protocol, you have the right to:
 
-Cessar o uso do aplicativo a qualquer momento.
+Cease using the application at any time.
 
-Transferir seus ativos para qualquer outra carteira compatível com ERC-20 (liberdade de custódia).
+Transfer your assets to any other ERC-20 compatible wallet (freedom of custody).
 
-8. ALTERAÇÕES NA POLÍTICA
-Reservamo-nos o direito de atualizar esta política para refletir mudanças regulatórias no mercado global de criptoativos. Notificaremos os usuários através de avisos no aplicativo sobre mudanças significativas.
+8. POLICY AMENDMENTS
+We reserve the right to update this policy to reflect regulatory changes in the global crypto-asset market. We will notify users of significant changes through in-app notices.
+
+🚀 Recommendation for Global Launch:
+This English version is crucial for listing on the Apple App Store and Google Play Store, as well as for the CertiK audit process. International investors, especially from the Asian and European markets, will look for this document to verify the project's legitimacy.
