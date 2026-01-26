@@ -45,5 +45,3 @@ Transfer your assets to any other ERC-20 compatible wallet (freedom of custody).
 8. POLICY AMENDMENTS
 We reserve the right to update this policy to reflect regulatory changes in the global crypto-asset market. We will notify users of significant changes through in-app notices.
 
-🚀 Recommendation for Global Launch:
-This English version is crucial for listing on the Apple App Store and Google Play Store, as well as for the CertiK audit process. International investors, especially from the Asian and European markets, will look for this document to verify the project's legitimacy.
